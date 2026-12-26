@@ -1,0 +1,6 @@
+{
+ "name":"extraterrestrial-v5-edit",
+ "private":true,
+ "version":"5.0.0",
+ "dependencies":{"esbuild":"0.25.1","three":"0.170.0","playwright":"1.62.1"}
+}
