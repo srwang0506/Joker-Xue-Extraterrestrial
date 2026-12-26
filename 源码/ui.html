@@ -1,0 +1,22 @@
+<header><div class="brand"><svg id="mark" viewBox="44 0 460 468"></svg><div><b>天外来物</b><small>EXTRATERRESTRIAL</small></div></div>
+<div class="context"><span class="dot"></span>北京 · 国家体育场 <span>2024.07.14</span></div>
+<div class="spacer"></div><span id="status">已载入原始编排</span><button id="undo" title="撤销">↶</button><button id="redo" title="重做">↷</button><button id="load">导入</button><input type="file" id="file" accept=".json" hidden><button id="save" class="accent">导出工程</button><button id="black">黑场</button>
+</header>
+<main>
+<aside id="list"><div class="section"><b>演出节目</b><small>55 段</small><button id="from">从头播放</button></div>
+<div id="filter"><input type="search" placeholder="查找节目或序号" id="search"></div>
+<div id="queue" class="scroll"></div></aside>
+<section id="center">
+ <div class="bar"><button id="showlist">节目</button><b>舞台监看</b><small class="live" id="live">暂停</small><div class="spacer"></div><select id="camera" title="机位"></select><button id="auto">自动切镜</button><button id="screen">截帧</button><button id="rec">录制</button><button id="pop">独立窗</button><button id="big" title="放大画面">⛶</button><button id="settings">控制</button></div>
+ <div id="viewport"><canvas id="view"></canvas><div id="spinner">正在装载舞台…</div><button id="leave">返回控制台　Esc</button><div id="toast"></div></div>
+ <div id="mix"><div class="bar"><b>灯组推杆</b><small>12 路</small><div id="selected"></div><div class="spacer"></div><button id="clear">复位灯组</button><button id="take">写入提示</button></div><div id="faders"></div></div>
+</section>
+<aside id="editor"><div class="section"><b>现场控制</b><span id="cueid"></span><button id="hold">手动保持</button></div><nav id="tabs"></nav>
+<div class="scroll" id="tools"></div><div class="sidefoot"><button id="insert">＋ 插入提示</button><button id="go" class="accent">GO　›</button></div></aside></main>
+<footer>
+<div class="bar"><button id="prev" title="上一段">❙◀</button><button id="play" title="播放或暂停">▶</button><button id="next" title="下一段">▶❙</button>
+<div id="now"></div><span id="stamp"></span><small id="duration">/ 02:51:19</small>
+<div class="spacer"></div><button id="back">−1 帧</button><button id="forth">+1 帧</button><input id="frame" type="number" min="1" max="246696" title="输入帧号"><select id="speed"><option>.25×</option><option>.5×</option><option selected>1×</option><option>2×</option><option>4×</option><option>8×</option><option>17.13×</option></select>
+<button id="loop">循环</button><button id="scale">全场</button></div>
+<div id="seek"><canvas id="track"></canvas><div id="needle"></div><div id="timehint"></div></div>
+</footer>

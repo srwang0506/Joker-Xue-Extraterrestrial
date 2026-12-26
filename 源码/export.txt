@@ -1,0 +1,17 @@
+const line=JSON.parse(fs.readFileSync('timeline.json'))
+fs.mkdirSync('movie/shots',{recursive:true})
+for(let i=0;i<line.shows.length;i++){
+ const key='movie/shots/'+String(i+1).padStart(2,'0')
+ if(fs.existsSync(key+'.json')&&fs.existsSync(key+'.h264')&&JSON.parse(fs.readFileSync(key+'.json')).size===fs.statSync(key+'.h264').size)continue
+ let start=Date.now()
+ const m=await page.evaluate(i=>window.renderChapter(i),i)
+ const file=fs.openSync(key+'.part','w')
+ try{for(let a=0;a<m.size;a+=1<<21){
+   const b=await page.evaluate(a=>window.readChunk(a,a+(1<<21)),a)
+   fs.writeSync(file,Buffer.from(b,'base64'))
+ }}finally{fs.closeSync(file)}
+ if(fs.statSync(key+'.part').size!==m.size)throw Error(i)
+ fs.renameSync(key+'.part',key+'.h264');fs.writeFileSync(key+'.json',JSON.stringify(m))
+ await page.evaluate(()=>window.payload=null)
+ console.log(i+1,line.shows[i].title,'f',m.end,'cues',m.cues,'fps',Math.round(m.count*1000/(Date.now()-start)),new Date().toISOString())
+}

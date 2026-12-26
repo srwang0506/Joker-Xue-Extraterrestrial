@@ -1,0 +1,21 @@
+cg=collection('46  /  航时 · 现场对照机位')
+def camera(k,label,p,t,lens):
+ n=k+'  /  '+label;d=D.cameras.new(n);o=put(n,d,cg)
+ w=lambda v:Vec((v[0],-v[2],v[1]))
+ o.location=w(p);o.rotation_euler=(w(t)-w(p)).to_track_quat('-Z','Y').to_euler()
+ d.clip_start=.025;d.clip_end=1100;d.passepartout_alpha=1;d.display_size=.25;d.lens=lens;d.sensor_width=36
+ return o
+camera('F01','主看台 · 出舱',(-10,7,96),(0,15.89,-.6),25.55)
+camera('F02','右上层 · 银边',(82,38,99),(0,23.2,-1.4),63)
+camera('F03','内场左侧 · 下照',(-20.4,1.41,46),(-1.4,18.9,-.4),20.8)
+camera('F04','机腹 · 悬降',(-8.3,3,21.4),(0,16.9,-1.4),32)
+camera('F05','七列分离',(2,8,84),(28,9,.4),78)
+camera('F06','左侧上层 · 全场',(-73,38.8,116),(0,11,.9),34.2)
+camera('F07','接驳井 · 对开',(-1,9,2.17),(0,17.65,-1.4),27)
+camera('F08','正中 · 双层舷线',(0,4.7,83),(0,20.65,-.1),41)
+camera('F09','舱体 · 悬索',(12.6,9.3,6.55),(0,13.85,-1.4),39)
+camera('F10','暖色谢幕',(21.7,4.7,107),(0,15.5,.97),28.1)
+camera('F11','全景 · 鸟巢前场',(-24.6,1.4,105),(0,15.75,.9),27)
+camera('F12','右侧 · 环幕与屏组',(68,28.7,102.2),(.6,15.85,2.1),35.9)
+def cam(k):return next(o for o in S.objects if o.type=='CAMERA' and o.name.startswith(k+'  /'))
+S.camera=cam('F01');S.frame_set(4921);bpy.context.view_layer.update()

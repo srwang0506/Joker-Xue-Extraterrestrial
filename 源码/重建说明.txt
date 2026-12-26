@@ -1,0 +1,18 @@
+重建说明
+
+正常观看、使用中控台和打开 Blender 不需要以下步骤。
+在本目录用 Node.js 20 以上版本安装依赖。依赖和版本见 package.json。npm install 之后运行 npm run build，会从交付的场景、贴图、灯光和 UI 源码生成本目录内一份新的「天外来物中控台.html」。原入口在上一级。需在可写的目录下运行。
+
+原始几何
+kit.mjs 定义组、灯光材质和形体。stage.mjs 包含飞船、28 组可动翼屏、支撑、升降与延伸台。props.mjs 包含木马、八塔、乐器、吊舱及机械。house.mjs 包含看台、灯海、声场外观、灯区和相机。npm run geometry 重建 scene.json、scene.bin 和 scene.gz。bin 是小端 float32，每顶点依次为 xyz、法线 xyz 和 uv，每三顶点组成三角形。坐标用米，Y 向上，Z 指向观众。gz 是网页内嵌的同一几何。
+art.mjs 与 gen-art.cjs 负责过程图案和字标描线。npm run assets 重新生成 art 中 20 张屏幕画面。此步需要支持 WebGL2 的本机 Chrome。
+修改完几何与画面后，运行 npm run build，同时需要新版 Blender 文件时在本目录执行
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup --python-exit-code 1 -P ../Blender/blender.py -- --data . --out ./新舞台.blend
+
+编排与画面
+ref/show.json 记录分段。samples.json 为主视角的光色统计，逐行保存全场秒数、红绿蓝主色、亮度、可信度和十二列的相对亮度。sequence.mjs 使用这些数据加上舞美规则生成 timeline.json。执行 node sequence.mjs 恢复默认编排，请事先保存手工改动。
+measure.py 仅供复核测光过程。重新测量时需要自行提供 ref/stills/A1.json 至 A28.json 以及 A1-0.jpg 等公开预览图分格。每个 JSON 含 times 秒数数组，每张图为十列十行。原参考图不随成品附送。重建和运行只需 samples.json。engine.mjs 驱动 WebGL 场景，app.mjs、ui.html 及 ui.css 定义中控台。
+
+剪辑
+cuts.mjs 是 55 段的机位表。movie.mjs 和 capture.cjs 按每个章节逐帧离线录制。npm run film 需要已安装的 Chrome、Python 3 和 FFmpeg 7.1。可用 CHROME 和 FF 两个环境变量设定可执行文件的路径。结果位于 movie 目录，含十分钟版、速览和章节表。重跑会自动跳过已录好的章节。若更改内容，先移走 movie/shots 内受影响的分片和对应 JSON 记录。本次交付未保留缓存。
+自编提示可通过中控台导出并在 Blender 目录导入。网页端播放、录制短片时可使用自编提示。十分钟导出工具按预设的 55 段、671 条提示做完整性校验。

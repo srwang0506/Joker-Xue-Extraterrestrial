@@ -1,0 +1,7 @@
+{
+ "name":"extraterrestrial-stage",
+ "version":"1.0.0",
+ "private":true,
+ "scripts":{"geometry":"node pack.mjs","build":"node build.cjs","assets":"node gen-art.cjs","film":"node chapter.mjs && MOVIE=1 node build.cjs && node capture.cjs && python3 movie/assemble.py && python3 movie/short.py"},
+ "dependencies":{"esbuild":"0.25.1","three":"0.170.0","playwright":"1.62.1"}
+}

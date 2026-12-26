@@ -1,0 +1,56 @@
+﻿编号	节目	开始	结束（不含）	起点秒	时长秒	起点依据	时长依据	来源段	段内开始	主记录链接	同场补证	舞台画面与取点说明
+1	开场前视频	00:00:00	00:00:25	0	25	分段起点	分段时长	A1	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=1		红色预告画面与提示页。
+2	暖场视频	00:00:25	00:00:51	25	26	分段起点	分段时长	A2	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=2		灰白画面过渡，末端出现倒计时图形。
+3	开场 VCR	00:00:51	00:03:09	51	138	分段起点	估计	A3	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=3		先见场内雾气，主屏随后切入飞船舱内与行星。
+4	天外来物	00:03:09	00:08:18	189	309	分段内估计	估计	A3	00:02:18	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=3&t=138	B1、C1	红色云层切回现场，银色碎片、青蓝环灯与白色光束。
+5	王子归来	00:08:18	00:13:26	498	308	分段内估计	估计	A3、A4	00:07:27	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=3&t=447	B2、C2–3	银灰画面切入舞群，白色喷射和宇航服造型出现。P4 为同曲尾段。
+6	慢半拍	00:13:26	00:17:29	806	243	分段起点	分段时长	A5	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=5	B3、C4	浅色舞群，粉紫竖灯与青蓝光束。
+7	Talking 1	00:17:29	00:27:59	1049	630	分段起点	分段时长	A6	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=6	B4、C5	独立互动段。
+8	丑八怪	00:27:59	00:31:30	1679	211	分段起点	分段时长	A7	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=7	C6–8	长道末端可见剪叉台升高，白光切绿色。
+9	火星人来过	00:31:30	00:36:04	1890	274	分段起点	分段时长	A8	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=8	B5、C9	由蓝灰行星转向红色、橙黄色火焰视觉。
+10	VCR 1	00:36:04	00:37:48	2164	104	分段起点	估计	A9	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=9		青红色控制舱、07 字样和投影界面。
+11	无数	00:37:48	00:43:48	2268	360	分段内估计	估计	A9	00:01:44	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=9&t=104	C10	控制舱切回有烟舞台，紫色光束过渡至红色几何和红带。含舞段引入。
+12	动物世界	00:43:48	00:47:38	2628	230	分段起点	分段时长	A10	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=10	B6	长扶梯画面贯穿前半，青蓝转红。
+13	Talking 2	00:47:38	00:56:51	2858	553	分段起点	分段时长	A11	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=11	B7、C11	独立互动段。
+14	刚刚好	00:56:51	01:03:32	3411	401	分段起点	分段时长	A12	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=12	B8、C12	保留现场互动、重起及合唱。
+15	崇拜	01:03:32	01:09:25	3812	353	分段起点	分段时长	A13	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=13	C13	蓝色水面、长扶梯意象与蓝紫光束。
+16	VCR 2	01:09:25	01:12:58	4165	213	分段起点	估计	A14	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=14		从室内场景转至历史人物与巨型生物，再经隧道回到舞台。
+17	组曲序幕	01:12:58	01:13:35	4378	37	分段内估计	估计	A14	00:03:33	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=14&t=213		隧道结束，紫色激光、游乐场亮灯，木马出场。
+18	认真的雪	01:13:35	01:14:55	4415	80	分段内估计	估计	A14	00:04:10	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=14&t=250	B9	木马、蓝色观众灯和竖向彩灯。
+19	深深爱过你	01:14:55	01:15:57	4495	62	分段内估计	估计	A14	00:05:30	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=14&t=330	B9	约332秒见曲名，随即切为粉紫背景。
+20	暧昧	01:15:57	01:16:33	4557	36	分段内估计	估计	A14	00:06:32	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=14&t=392	B10	粉紫过渡到蓝色逆光，约396秒见下一首署名。
+21	黄色枫叶	01:16:33	01:17:12	4593	39	分段内估计	估计	A14	00:07:08	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=14&t=428	B10	木马暖灯与红色背景转换，约443至459秒可辨本曲字幕。
+22	绅士	01:17:12	01:18:53	4632	101	分段内估计	估计	A14	00:07:47	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=14&t=467	B10、C14	约470秒出现曲目署名，随后红光、白光变换。
+23	天份	01:18:53	01:20:00	4733	67	分段内估计	估计	A14	00:09:28	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=14&t=568	C15	红光转蓝，约575秒见署名，舞台上有细长的彩色装置。
+24	怪咖	01:20:00	01:21:09	4800	69	分段内估计	估计	A14	00:10:35	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=14&t=635	C16	约639秒见署名，紫色灯束转彩色拼片。
+25	哑巴	01:21:09	01:22:53	4869	104	分段内估计	估计	A14、A15、A16	00:11:44	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=14&t=704	C17	绿色竖向光点出现。P15 及 P16 开头延续同一段。
+26	情书	01:22:53	01:24:28	4973	95	分段内估计	估计	A16	00:00:49	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=16&t=49	C18	绿蓝转为金色，白衣舞群与信封道具出现。
+27	方圆几里	01:24:28	01:26:05	5068	97	分段内估计	估计	A16	00:02:24	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=16&t=144	C19	亮金转花卉和粉红色块，200秒可辨本曲字幕。
+28	其实	01:26:05	01:27:19	5165	74	分段内估计	估计	A16	00:04:01	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=16&t=241	C20	花卉和粉紫画面延续，248秒可辨本曲字幕。
+29	一半	01:27:19	01:28:56	5239	97	分段内估计	估计	A16	00:05:15	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=16&t=315		由合唱灯海转至立麦和暗蓝追光，界点把握较低。
+30	意外	01:28:56	01:31:13	5336	137	分段内估计	估计	A16	00:06:52	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=16&t=412	C21	剪叉台上吉他手入画，观众区转为多色，界点把握较低。
+31	违背的青春	01:31:13	01:32:46	5473	93	分段内估计	估计	A16	00:09:09	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=16&t=549	B11、C22	观众灯由浅蓝转红橙，591秒可辨本曲字幕。
+32	我好像在哪见过你（DJ版）	01:32:46	01:38:39	5566	353	分段内估计	估计	A16	00:10:42	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=16&t=642	B12、C23–24	红色观众灯亮起，随后依次出现深蓝追光、紫色激光和群舞。
+33	Talking 3 · 嘉宾出场前	01:38:39	01:40:38	5919	119	分段起点	估计	A17	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=17	B13–14	独唱后互动，主屏粉色背景。
+34	像风一样	01:40:38	01:45:41	6038	303	分段内估计	估计	A17	00:01:59	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=17&t=119	B16–17、C25–26	全场转紫，亮灯的木马重新入画，李健加入合唱。
+35	Talking 3 · 嘉宾互动	01:45:41	01:47:45	6341	124	分段内估计	估计	A17	00:07:02	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=17&t=422	B15、C26	由蓝色合唱尾声切入两人交流。
+36	假如爱有天意	01:47:45	01:53:04	6465	319	分段内估计	估计	A17	00:09:06	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=17&t=546	B18、C27–28	蓝色灯海与光柱起，李健独唱。
+37	VCR 3	01:53:04	01:53:36	6784	32	分段起点	分段时长	A18	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=18		红色控制界面切蓝色漩涡，回到飞船舱内。
+38	乐队 Showtime	01:53:36	01:56:53	6816	197	分段起点	分段时长	A19	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=19		多色横扫光束和乐队展示。
+39	AI	01:56:53	02:02:46	7013	353	分段起点	分段时长	A20	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=20	B19	蓝白扇形光束、虚拟树林、紫色灯阵。
+40	野心	02:02:46	02:06:28	7366	222	分段起点	估计	A21	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=21		蓝紫色银河和星云，红色光柱穿插。
+41	Stay Here	02:06:28	02:09:40	7588	192	分段内估计	估计	A21	00:03:42	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=21&t=222		舞群退场转暗，冷色人群灯海亮起。分界取主记录标注顺序，时点把握较低。
+42	Talking 4	02:09:40	02:11:56	7780	136	分段内估计	估计	A21	00:06:54	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=21&t=414	C29	特写转键盘与观众互动，段末多次切向席区。
+43	陪你去流浪	02:11:56	02:17:54	7916	358	分段起点	估计	A22	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=22	C30–31	紫粉追光，后半场出现大量白点与圆形舞台装置。
+44	Encore · 返场等候	02:17:54	02:19:19	8274	85	分段内估计	估计	A22、A23	00:05:58	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=22&t=358	C32	圆形画面消退，转星球地平线和观众灯海。延续至 P23 开头。
+45	返场鼓点与过场	02:19:19	02:22:10	8359	171	分段内估计	估计	A23	00:00:59	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=23&t=59		绿色场灯、大屏鼓手、蓝绿激光和行星红光。
+46	这么久没见	02:22:10	02:25:39	8530	209	分段内估计	估计	A23	00:03:50	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=23&t=230	C33	亮白切换至山地日出，升降台、金色斜光。
+47	返场互动	02:25:39	02:26:38	8739	59	分段起点	估计	A24	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=24		先为台前互动，月亮与蓝色光点亮起的时刻作下一曲预演分界。
+48	你还要我怎样	02:26:38	02:32:10	8798	332	分段内估计	估计	A24	00:00:59	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=24&t=59	C34–35	月亮与蓝色光点，后半转黑白光束。
+49	演员	02:32:10	02:36:48	9130	278	分段起点	分段时长	A25	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=25	C36–37	主记录题作「绅士」，同场 C36、37 均题作「演员」。两者均为白衣、蓝色观众灯，采用 C 的曲名。
+50	Talking 5	02:36:48	02:39:49	9408	181	分段起点	分段时长	A26	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=26		独立互动段，末尾切红。
+51	那是你离开了北京的生活	02:39:49	02:44:26	9589	277	分段起点	分段时长	A27	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=27	B20、C38	红底与金色斜光、白色追光。
+52	念	02:44:26	02:44:55	9866	29	分段起点	估计	A28	00:00:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=28	C39	红色竖向屏幕，进入体育场环屏的巡演回顾。
+53	巡演城市回顾与致谢	02:44:55	02:45:55	9895	60	分段内估计	估计	A28	00:00:29	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=28&t=29	C40	约31至42秒可见城市名沿场馆环屏滚动，随后转向主屏和白色逆光。
+54	天外来物（Ending）	02:45:55	02:49:26	9955	211	分段内估计	估计	A28	00:01:29	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=28&t=89	C41–42	红色切到暖金光束，之后多次出现终曲字幕。
+55	谢幕与片尾	02:49:26	02:51:19	10166	113	分段内估计	估计	A28	00:05:00	https://www.bilibili.com/video/BV1u3b7ehEBo/?p=28&t=300	C43	团队列队鞠躬，主屏转谢幕名单。
